@@ -2,7 +2,7 @@
 
 **Free community cybersecurity alerts and digital safety resources for Hawaiʻi residents.**
 
-A nonprofit community platform by [Hawaiian Islands CyberGuru Academy](https://cyberguruacademy.org).
+A nonprofit community platform by [Hawaiian Island CyberGuru Academy](https://cyberguruacademy.org).
 
 ## Features
 - 🚨 Live scam alerts — reported by community, filtered by island
@@ -26,4 +26,4 @@ npm start
 Deployed automatically via Cloudflare Pages on push to `main`.
 
 ---
-© 2025 Hawaiian Islands CyberGuru Academy. All Rights Reserved.
+© 2025 Hawaiian Island CyberGuru Academy. All Rights Reserved.
