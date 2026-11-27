@@ -1,4 +1,4 @@
-# 🦉 PueoWatch Hawaiʻi
+# 🦉 Island CyberSecure Watch Hawaiʻi
 
 **Free community cybersecurity alerts and digital safety resources for Hawaiʻi residents.**
 
